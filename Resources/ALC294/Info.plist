@@ -124,6 +124,14 @@
 				<key>Path</key>
 				<string>layout537.xml.zlib</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>UX533 ALC294 based on layout66, speaker pinconfig fixed to 0x17</string>
+				<key>Id</key>
+				<integer>538</integer>
+				<key>Path</key>
+				<string>layout538.xml.zlib</string>
+			</dict>
 		</array>
 		<key>Platforms</key>
 		<array>
@@ -238,6 +246,14 @@
 				<integer>537</integer>
 				<key>Path</key>
 				<string>Platforms537.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>UX533 ALC294 platform66, headphone kept and ID remapped</string>
+				<key>Id</key>
+				<integer>538</integer>
+				<key>Path</key>
+				<string>Platforms538.xml.zlib</string>
 			</dict>
 		</array>
 	</dict>

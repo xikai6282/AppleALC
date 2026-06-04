@@ -17046,6 +17046,34 @@
 					<key>Comment</key>
 					<string>UX533 ALC294: layout535 + Linux headset headphone-mode coef 0x45=0x4289</string>
 				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>
+					AwAAAA==
+					</data>
+					<key>Codec</key>
+					<string>KKKIIINNN - ALC294 ASUS X542UQR</string>
+					<key>CodecID</key>
+					<integer>283902612</integer>
+					<key>ConfigData</key>
+					<data>
+					AhccIAIXHRACFx4hAhcfAQG3HDABtx0BAbce
+					pwG3H5ABlxwwAZcdEAGXHoEBlx8BAXccIAF3
+					HQEBdx4TAXcfkAF3DAIBtwwCAhcMAg==
+					</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>538</integer>
+					<key>WakeConfigData</key>
+					<data>
+					AXcMAgG3DAICFwwC
+					</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+					<key>Comment</key>
+					<string>UX533 ALC294: layout66 headphone with speaker pinconfig moved from 0x14 to 0x17</string>
+				</dict>
 			</array>
 			<key>IOClass</key>
 			<string>AppleALC</string>
