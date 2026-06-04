@@ -17052,14 +17052,14 @@
 					AwAAAA==
 					</data>
 					<key>Codec</key>
-					<string>KKKIIINNN - ALC294 ASUS X542UQR</string>
+					<string>xikai6282 - ALC294 ASUS UX533</string>
 					<key>CodecID</key>
 					<integer>283902612</integer>
 					<key>ConfigData</key>
 					<data>
-					AhccIAIXHRACFx4hAhcfAQG3HDABtx0BAbce
-					pwG3H5ABlxwwAZcdEAGXHoEBlx8BAXccIAF3
-					HQEBdx4TAXcfkAF3DAIBtwwCAhcMAg==
+					AhccIAIXHRACFx4hAhcfAQEnHDABJx0BASce
+					pgEnH5ABlxwwAZcdEAGXHoEBlx8BAXccIAF3
+					HQEBdx4TAXcfkAF3DAICFwwC
 					</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
@@ -17067,12 +17067,12 @@
 					<integer>538</integer>
 					<key>WakeConfigData</key>
 					<data>
-					AXcMAgG3DAICFwwC
+					AXcMAgIXDAI=
 					</data>
 					<key>WakeVerbReinit</key>
 					<true/>
 					<key>Comment</key>
-					<string>UX533 ALC294: layout66 headphone with speaker pinconfig moved from 0x14 to 0x17</string>
+					<string>UX533 ALC294: layout66 headphone/speaker output plus codec-correct internal mic node 0x12</string>
 				</dict>
 			</array>
 			<key>IOClass</key>
