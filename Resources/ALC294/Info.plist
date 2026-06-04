@@ -116,6 +116,14 @@
 				<key>Path</key>
 				<string>layout535.xml.zlib</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>UX533 ALC294 codec pins plus Linux headphone-mode coef 0x45=0x4289</string>
+				<key>Id</key>
+				<integer>537</integer>
+				<key>Path</key>
+				<string>layout537.xml.zlib</string>
+			</dict>
 		</array>
 		<key>Platforms</key>
 		<array>
@@ -222,6 +230,14 @@
 				<integer>535</integer>
 				<key>Path</key>
 				<string>Platforms535.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>UX533 ALC294 platform, 535 routing with headphone-mode coef test</string>
+				<key>Id</key>
+				<integer>537</integer>
+				<key>Path</key>
+				<string>Platforms537.xml.zlib</string>
 			</dict>
 		</array>
 	</dict>

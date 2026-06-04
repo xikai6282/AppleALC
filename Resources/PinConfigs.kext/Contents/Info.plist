@@ -17016,6 +17016,36 @@
 					<key>Comment</key>
 					<string>UX533 ALC294: layout44/534 + codec Linux pin fixup for 0x19/0x21</string>
 				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>
+					AwAAAA==
+					</data>
+					<key>Codec</key>
+					<string>narcyzzo - Realtek ALC294 for ASUS UX534FAC</string>
+					<key>CodecID</key>
+					<integer>283902612</integer>
+					<key>ConfigData</key>
+					<data>
+					ASccEAEnHQEBJx6gAScfkAF3HCABdx0BAXce
+					EwF3H5ABdwwCAZccPAGXHRABlx6hAZcfAQIX
+					HCACFx0QAhceIQIXHwMCFwwCAgUADwIEd3QC
+					BQBFAgRCiQIFABACBAQgAgUAGwIETksCBQBA
+					AgSIAA==
+					</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>537</integer>
+					<key>WakeConfigData</key>
+					<data>
+					AXcMAgIXDAI=
+					</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+					<key>Comment</key>
+					<string>UX533 ALC294: layout535 + Linux headset headphone-mode coef 0x45=0x4289</string>
+				</dict>
 			</array>
 			<key>IOClass</key>
 			<string>AppleALC</string>
