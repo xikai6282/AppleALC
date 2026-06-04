@@ -64,6 +64,8 @@
 							</dict>
 						</array>
 					</array>
+				</array>
+				<array>
 					<array>
 						<array>
 							<dict>
@@ -211,7 +213,7 @@
 			<key>PathMapID</key>
 			<integer>538</integer>
 			<key>Comments</key>
-			<string>UX533 ALC294 layout538: codec-correct input paths from Linux dump, output paths from layout66</string>
+			<string>UX533 ALC294 layout538: keep headphone-working init, add codec-correct internal mic node 0x12</string>
 		</dict>
 	</array>
 </dict>

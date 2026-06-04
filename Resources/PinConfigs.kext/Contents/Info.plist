@@ -17057,9 +17057,10 @@
 					<integer>283902612</integer>
 					<key>ConfigData</key>
 					<data>
-					AhccIAIXHRACFx4hAhcfAQEnHDABJx0BASce
-					pgEnH5ABlxwwAZcdEAGXHoEBlx8BAXccIAF3
-					HQEBdx4TAXcfkAF3DAICFwwC
+					AhccIAIXHRACFx4hAhcfAQG3HDABtx0BAbce
+					pwG3H5ABlxwwAZcdEAGXHoEBlx8BAXccIAF3
+					HQEBdx4TAXcfkAEnHDABJx0BAScepgEnH5AB
+					dwwCAbcMAgIXDAI=
 					</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
@@ -17067,12 +17068,12 @@
 					<integer>538</integer>
 					<key>WakeConfigData</key>
 					<data>
-					AXcMAgIXDAI=
+					AXcMAgG3DAICFwwC
 					</data>
 					<key>WakeVerbReinit</key>
 					<true/>
 					<key>Comment</key>
-					<string>UX533 ALC294: layout66 headphone/speaker output plus codec-correct internal mic node 0x12</string>
+					<string>UX533 ALC294: preserve headphone-working layout538 init and add real internal mic node 0x12</string>
 				</dict>
 			</array>
 			<key>IOClass</key>
