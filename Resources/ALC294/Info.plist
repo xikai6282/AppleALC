@@ -116,6 +116,14 @@
 				<key>Path</key>
 				<string>layout535.xml.zlib</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>UX533 ALC294 codec-matched pins plus headphone DAC 0x03</string>
+				<key>Id</key>
+				<integer>536</integer>
+				<key>Path</key>
+				<string>layout536.xml.zlib</string>
+			</dict>
 		</array>
 		<key>Platforms</key>
 		<array>
@@ -222,6 +230,14 @@
 				<integer>535</integer>
 				<key>Path</key>
 				<string>Platforms535.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>UX533 ALC294 platform, 535 pins with headphone path 0x21 to DAC 0x03</string>
+				<key>Id</key>
+				<integer>536</integer>
+				<key>Path</key>
+				<string>Platforms536.xml.zlib</string>
 			</dict>
 		</array>
 	</dict>
